@@ -50,7 +50,7 @@ Check the desktop, browser, store, networking and audio in the virtual machine.
 This is a build kit, not a finished ISO. Full ISO generation, boot and physical hardware compatibility remain unverified. Secure Boot is unverified; ARM and proprietary NVIDIA drivers are not supported by this build. No permanent installer or persistence is included. Test in a VM first.
 
 
-# FusionOS 8.0 --- Platinum Edition
+# FusionOS 8.0 Platinum --- Python Edition
 
 A Windows-inspired desktop environment written in Python using PySide6 (Qt 6) and Tkinter.
 
